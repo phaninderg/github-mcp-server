@@ -1,0 +1,19 @@
+{
+  "githubToken": "ghp_YOUR_GITHUB_TOKEN_HERE",
+  "baseUrl": "https://api.github.com",
+  "organization": "your-organization-name",
+  "defaultBranch": "main",
+  "pagination": {
+    "repositoriesPerPage": 100,
+    "issuesPerPage": 50,
+    "pullRequestsPerPage": 50,
+    "searchResultsPerPage": 30
+  },
+  "server": {
+    "name": "github-mcp-server",
+    "version": "1.0.0"
+  },
+  "ui": {
+    "showEmojis": true
+  }
+}
